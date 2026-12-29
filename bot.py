@@ -3,7 +3,7 @@ import wgram
 import time
 import random
 
-TOKEN = os.environ.get("BOT_TOKEN")
+TOKEN = os.environ.get("BOTTOKEN")
 
 bot = wgram.start(TOKEN)
 
